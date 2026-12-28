@@ -1,6 +1,25 @@
 {
-    "textures":  {
-                     "layer0":  "stockpile:item/dragonsteel_fishing_rod"
-                 },
-    "parent":  "minecraft:item/handheld_rod"
+  "parent": "minecraft:item/handheld_rod",
+  "loader": "neoforge:item_layers",
+  "textures": {
+    "layer0": "stockpile:item/dragonsteel_fishing_rod",
+    "layer1": "stockpile:item/dragonsteel_fishing_rod_glow"
+  },
+  "neoforge_data": {
+    "layers": {
+      "1": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "minecraft:cast": 1
+      },
+      "model": "stockpile:item/dragonsteel_fishing_rod_cast"
+    }
+  ]
 }

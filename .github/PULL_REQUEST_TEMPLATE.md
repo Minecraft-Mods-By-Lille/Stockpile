@@ -1,4 +1,4 @@
-Thank you for contributing to the mod! Before you submit your Pull Request, please check that you have addressed the points below. Filling out this template will help us review your PR more quickly 😊.
+Thank you for contributing to Stockpile! Before you submit your Pull Request, please check that you have addressed the points below. Filling out this template will help us review your PR more quickly.
 
 ## Description of Changes
 
@@ -14,8 +14,8 @@ If this PR fixes or is related to an open issue, please link to it (e.g., "Fixes
 - [ ] I have tested the changes in-game to confirm everything works as expected.
 - [ ] I have updated documentation (README or Wiki) if my changes require it.
 - [ ] I have added credit in the mod (e.g., credits section) if I introduced new content, or I am fine with being credited by the maintainers.
-- [ ] My submission follows the [Contributing Guide](../CONTRIBUTING.md) and I have adhered to the [Code of Conduct](../CODE_OF_CONDUCT.md).
+- [ ] My submission follows the [Contributing Guide](https://github.com/Minecraft-Mods-By-Lille/Stockpile/blob/EDGE_Repo/.github/CONTRIBUTING.md) and I have adhered to the [Code of Conduct](https://github.com/Minecraft-Mods-By-Lille/Stockpile/blob/EDGE_Repo/.github/CODE_OF_CONDUCT.md).
 
 ---
 
-Once all the boxes are checked, you can confidently submit your pull request! We'll review it and provide feedback as soon as possible. Thank you for helping improve the mod 🎉.
+Once all the boxes are checked, you can confidently submit your pull request! We'll review it and provide feedback as soon as possible. Thank you for helping improve the mod.

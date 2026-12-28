@@ -1,6 +1,14 @@
 {
-    "textures":  {
-                     "layer0":  "stockpile:item/hardened_clay_fishing_rod"
-                 },
-    "parent":  "minecraft:item/handheld_rod"
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "stockpile:item/hardened_clay_fishing_rod"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "minecraft:cast": 1
+      },
+      "model": "stockpile:item/hardened_clay_fishing_rod_cast"
+    }
+  ]
 }

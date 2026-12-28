@@ -1,0 +1,52 @@
+{
+  "parent": "stockpile:tools/prismarine_shovel",
+  "display": {
+    "icon": {
+      "id": "stockpile:prismarine_paxel"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_prismarine_paxel.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_prismarine_paxel.description",
+      "extra": [
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "advancement.stockpile.reward_items",
+          "with": [
+            "50",
+            "4",
+            {
+              "translate": "item.minecraft.prismarine_shard"
+            }
+          ],
+          "color": "gold"
+        }
+      ]
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:prismarine_paxel"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50,
+    "loot": [
+      "stockpile:reward/prismarine_paxel"
+    ]
+  }
+}

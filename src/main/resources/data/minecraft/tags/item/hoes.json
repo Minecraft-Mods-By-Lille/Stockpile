@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "stockpile:bone_hoe",
+    "stockpile:hardened_clay_hoe",
+    "stockpile:crystal_glass_hoe",
+    "stockpile:prismarine_hoe",
+    "stockpile:obsidian_alloy_hoe",
+    "stockpile:adamantine_hoe",
+    "stockpile:voidsteel_hoe",
+    "stockpile:starlight_steel_hoe",
+    "stockpile:dragonsteel_hoe"
+  ]
+}

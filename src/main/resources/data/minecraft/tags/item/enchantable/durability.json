@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "stockpile:bone_shears",
+    "stockpile:hardened_clay_shears",
+    "stockpile:crystal_glass_shears",
+    "stockpile:prismarine_shears",
+    "stockpile:obsidian_alloy_shears",
+    "stockpile:adamantine_shears",
+    "stockpile:voidsteel_shears",
+    "stockpile:starlight_steel_shears",
+    "stockpile:dragonsteel_shears",
+    "stockpile:bone_fishing_rod",
+    "stockpile:hardened_clay_fishing_rod",
+    "stockpile:crystal_glass_fishing_rod",
+    "stockpile:prismarine_fishing_rod",
+    "stockpile:obsidian_alloy_fishing_rod",
+    "stockpile:adamantine_fishing_rod",
+    "stockpile:voidsteel_fishing_rod",
+    "stockpile:starlight_steel_fishing_rod",
+    "stockpile:dragonsteel_fishing_rod",
+    "stockpile:toy_sword"
+  ]
+}

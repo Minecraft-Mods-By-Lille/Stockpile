@@ -1,0 +1,407 @@
+{
+	chapter.3C1DA496C2FBB7EB.title: "{\"translate\":\"advancement.stockpile.root.title\"}"
+	quest.19C28892E0B12299.title: "{\"translate\":\"advancement.stockpile.root.title\"}"
+	quest.19C28892E0B12299.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.root.description\"}"
+	]
+	quest.2F78E6F476E3FD6B.title: "{\"translate\":\"advancement.stockpile.first_toy.title\"}"
+	quest.2F78E6F476E3FD6B.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.first_toy.description\"}"
+	]
+	quest.090E0B5CD1790F07.title: "{\"translate\":\"advancement.stockpile.path_bone.title\"}"
+	quest.090E0B5CD1790F07.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.path_bone.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward\",\"with\":[\"10\"],\"color\":\"gold\"}"
+	]
+	quest.22990921D5916C25.title: "{\"translate\":\"advancement.stockpile.craft_bone_sword.title\"}"
+	quest.22990921D5916C25.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_bone_sword.description\"}"
+	]
+	quest.4D36FD47D6B4DE75.title: "{\"translate\":\"advancement.stockpile.craft_bone_spear.title\"}"
+	quest.4D36FD47D6B4DE75.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_bone_spear.description\"}"
+	]
+	quest.7967BC1396339329.title: "{\"translate\":\"advancement.stockpile.craft_bone_hoe.title\"}"
+	quest.7967BC1396339329.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_bone_hoe.description\"}"
+	]
+	quest.3B1FE13381BF7173.title: "{\"translate\":\"advancement.stockpile.craft_bone_pickaxe.title\"}"
+	quest.3B1FE13381BF7173.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_bone_pickaxe.description\"}"
+	]
+	quest.0EC346DBAD0AFD5F.title: "{\"translate\":\"advancement.stockpile.craft_bone_axe.title\"}"
+	quest.0EC346DBAD0AFD5F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_bone_axe.description\"}"
+	]
+	quest.276B7DAB6706C6C5.title: "{\"translate\":\"advancement.stockpile.craft_bone_shovel.title\"}"
+	quest.276B7DAB6706C6C5.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_bone_shovel.description\"}"
+	]
+	quest.3E3F42F87A466C6B.title: "{\"translate\":\"advancement.stockpile.craft_bone_shears.title\"}"
+	quest.3E3F42F87A466C6B.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_bone_shears.description\"}"
+	]
+	quest.20DF7E57CD0BFE1F.title: "{\"translate\":\"advancement.stockpile.craft_bone_paxel.title\"}"
+	quest.20DF7E57CD0BFE1F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_bone_paxel.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward_items\",\"with\":[\"10\",\"8\",{\"translate\":\"item.minecraft.bone_meal\"}],\"color\":\"gold\"}"
+	]
+	quest.6C427D8010499071.title: "{\"translate\":\"advancement.stockpile.craft_bone_fishing_rod.title\"}"
+	quest.6C427D8010499071.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_bone_fishing_rod.description\"}"
+	]
+	quest.3A5790F82A787A81.title: "{\"translate\":\"advancement.stockpile.path_hardened_clay.title\"}"
+	quest.3A5790F82A787A81.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.path_hardened_clay.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward\",\"with\":[\"15\"],\"color\":\"gold\"}"
+	]
+	quest.77E1A4167A8C185D.title: "{\"translate\":\"advancement.stockpile.craft_hardened_clay_sword.title\"}"
+	quest.77E1A4167A8C185D.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_hardened_clay_sword.description\"}"
+	]
+	quest.1B92D4729AA2AB17.title: "{\"translate\":\"advancement.stockpile.craft_hardened_clay_spear.title\"}"
+	quest.1B92D4729AA2AB17.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_hardened_clay_spear.description\"}"
+	]
+	quest.041029E677DF47B1.title: "{\"translate\":\"advancement.stockpile.craft_hardened_clay_hoe.title\"}"
+	quest.041029E677DF47B1.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_hardened_clay_hoe.description\"}"
+	]
+	quest.3F56780EE36CB025.title: "{\"translate\":\"advancement.stockpile.craft_hardened_clay_pickaxe.title\"}"
+	quest.3F56780EE36CB025.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_hardened_clay_pickaxe.description\"}"
+	]
+	quest.57200119BF571DE5.title: "{\"translate\":\"advancement.stockpile.craft_hardened_clay_axe.title\"}"
+	quest.57200119BF571DE5.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_hardened_clay_axe.description\"}"
+	]
+	quest.4087B668E11E2FB7.title: "{\"translate\":\"advancement.stockpile.craft_hardened_clay_shovel.title\"}"
+	quest.4087B668E11E2FB7.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_hardened_clay_shovel.description\"}"
+	]
+	quest.6FEB83240C9F232B.title: "{\"translate\":\"advancement.stockpile.craft_hardened_clay_shears.title\"}"
+	quest.6FEB83240C9F232B.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_hardened_clay_shears.description\"}"
+	]
+	quest.306AADC98E6621B7.title: "{\"translate\":\"advancement.stockpile.craft_hardened_clay_paxel.title\"}"
+	quest.306AADC98E6621B7.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_hardened_clay_paxel.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward_items\",\"with\":[\"15\",\"8\",{\"translate\":\"item.minecraft.clay_ball\"}],\"color\":\"gold\"}"
+	]
+	quest.347E4D2D1EB52C4B.title: "{\"translate\":\"advancement.stockpile.craft_hardened_clay_fishing_rod.title\"}"
+	quest.347E4D2D1EB52C4B.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_hardened_clay_fishing_rod.description\"}"
+	]
+	quest.6C3CECC963B452FD.title: "{\"translate\":\"advancement.stockpile.path_crystal_glass.title\"}"
+	quest.6C3CECC963B452FD.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.path_crystal_glass.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward\",\"with\":[\"20\"],\"color\":\"gold\"}"
+	]
+	quest.30709165438C5E6D.title: "{\"translate\":\"advancement.stockpile.craft_crystal_glass_sword.title\"}"
+	quest.30709165438C5E6D.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_crystal_glass_sword.description\"}"
+	]
+	quest.49B6634B5D5D8017.title: "{\"translate\":\"advancement.stockpile.craft_crystal_glass_spear.title\"}"
+	quest.49B6634B5D5D8017.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_crystal_glass_spear.description\"}"
+	]
+	quest.32AB6D90EAE09BE9.title: "{\"translate\":\"advancement.stockpile.craft_crystal_glass_hoe.title\"}"
+	quest.32AB6D90EAE09BE9.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_crystal_glass_hoe.description\"}"
+	]
+	quest.056FCC1C9CA233DF.title: "{\"translate\":\"advancement.stockpile.craft_crystal_glass_pickaxe.title\"}"
+	quest.056FCC1C9CA233DF.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_crystal_glass_pickaxe.description\"}"
+	]
+	quest.5339648E49317949.title: "{\"translate\":\"advancement.stockpile.craft_crystal_glass_axe.title\"}"
+	quest.5339648E49317949.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_crystal_glass_axe.description\"}"
+	]
+	quest.4DAB1ABF1A0CCA4F.title: "{\"translate\":\"advancement.stockpile.craft_crystal_glass_shovel.title\"}"
+	quest.4DAB1ABF1A0CCA4F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_crystal_glass_shovel.description\"}"
+	]
+	quest.147CC46DC63204FB.title: "{\"translate\":\"advancement.stockpile.craft_crystal_glass_shears.title\"}"
+	quest.147CC46DC63204FB.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_crystal_glass_shears.description\"}"
+	]
+	quest.4DE40202BA37D021.title: "{\"translate\":\"advancement.stockpile.craft_crystal_glass_paxel.title\"}"
+	quest.4DE40202BA37D021.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_crystal_glass_paxel.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward_items\",\"with\":[\"20\",\"8\",{\"translate\":\"block.minecraft.glass_pane\"}],\"color\":\"gold\"}"
+	]
+	quest.68378FD7C9D9489F.title: "{\"translate\":\"advancement.stockpile.craft_crystal_glass_fishing_rod.title\"}"
+	quest.68378FD7C9D9489F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_crystal_glass_fishing_rod.description\"}"
+	]
+	quest.3F4CBAECF9740BA5.title: "{\"translate\":\"advancement.stockpile.path_prismarine.title\"}"
+	quest.3F4CBAECF9740BA5.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.path_prismarine.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward\",\"with\":[\"50\"],\"color\":\"gold\"}"
+	]
+	quest.6C2C8453417FA28B.title: "{\"translate\":\"advancement.stockpile.craft_prismarine_sword.title\"}"
+	quest.6C2C8453417FA28B.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_prismarine_sword.description\"}"
+	]
+	quest.0BB6BC7627921E5F.title: "{\"translate\":\"advancement.stockpile.craft_prismarine_spear.title\"}"
+	quest.0BB6BC7627921E5F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_prismarine_spear.description\"}"
+	]
+	quest.6C623846EFA23C7B.title: "{\"translate\":\"advancement.stockpile.craft_prismarine_hoe.title\"}"
+	quest.6C623846EFA23C7B.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_prismarine_hoe.description\"}"
+	]
+	quest.319FE47F2F2646A7.title: "{\"translate\":\"advancement.stockpile.craft_prismarine_pickaxe.title\"}"
+	quest.319FE47F2F2646A7.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_prismarine_pickaxe.description\"}"
+	]
+	quest.5A0F637252123F95.title: "{\"translate\":\"advancement.stockpile.craft_prismarine_axe.title\"}"
+	quest.5A0F637252123F95.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_prismarine_axe.description\"}"
+	]
+	quest.57722641ACDD007F.title: "{\"translate\":\"advancement.stockpile.craft_prismarine_shovel.title\"}"
+	quest.57722641ACDD007F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_prismarine_shovel.description\"}"
+	]
+	quest.212A6815D9822E9F.title: "{\"translate\":\"advancement.stockpile.craft_prismarine_shears.title\"}"
+	quest.212A6815D9822E9F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_prismarine_shears.description\"}"
+	]
+	quest.1DB0F6FBF93D451F.title: "{\"translate\":\"advancement.stockpile.craft_prismarine_paxel.title\"}"
+	quest.1DB0F6FBF93D451F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_prismarine_paxel.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward_items\",\"with\":[\"50\",\"4\",{\"translate\":\"item.minecraft.prismarine_shard\"}],\"color\":\"gold\"}"
+	]
+	quest.21858C58FDE5C8B1.title: "{\"translate\":\"advancement.stockpile.craft_prismarine_fishing_rod.title\"}"
+	quest.21858C58FDE5C8B1.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_prismarine_fishing_rod.description\"}"
+	]
+	quest.0925DDC573713049.title: "{\"translate\":\"advancement.stockpile.obsidian_alloy_ingot.title\"}"
+	quest.0925DDC573713049.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.obsidian_alloy_ingot.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward\",\"with\":[\"50\"],\"color\":\"gold\"}"
+	]
+	quest.116846704BC49D7D.title: "{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_sword.title\"}"
+	quest.116846704BC49D7D.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_sword.description\"}"
+	]
+	quest.4C827401FFE0437F.title: "{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_spear.title\"}"
+	quest.4C827401FFE0437F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_spear.description\"}"
+	]
+	quest.7EB128DB1866121F.title: "{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_hoe.title\"}"
+	quest.7EB128DB1866121F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_hoe.description\"}"
+	]
+	quest.517EE85645EB758D.title: "{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_pickaxe.title\"}"
+	quest.517EE85645EB758D.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_pickaxe.description\"}"
+	]
+	quest.7537232F4748B097.title: "{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_axe.title\"}"
+	quest.7537232F4748B097.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_axe.description\"}"
+	]
+	quest.0B64EC5E0B2627AB.title: "{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_shovel.title\"}"
+	quest.0B64EC5E0B2627AB.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_shovel.description\"}"
+	]
+	quest.606C5DD92EE64DED.title: "{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_shears.title\"}"
+	quest.606C5DD92EE64DED.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_shears.description\"}"
+	]
+	quest.7388A2B28EFB3829.title: "{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_paxel.title\"}"
+	quest.7388A2B28EFB3829.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_paxel.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward_items\",\"with\":[\"50\",\"1\",{\"translate\":\"item.stockpile.obsidian_alloy_ingot\"}],\"color\":\"gold\"}"
+	]
+	quest.5D7E5FC31BB850CD.title: "{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_fishing_rod.title\"}"
+	quest.5D7E5FC31BB850CD.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_obsidian_alloy_fishing_rod.description\"}"
+	]
+	quest.0F7E4604B856412F.title: "{\"translate\":\"advancement.stockpile.adamantine_ingot.title\"}"
+	quest.0F7E4604B856412F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.adamantine_ingot.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward\",\"with\":[\"100\"],\"color\":\"gold\"}"
+	]
+	quest.36EC3DEB278A5F61.title: "{\"translate\":\"advancement.stockpile.craft_adamantine_sword.title\"}"
+	quest.36EC3DEB278A5F61.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_adamantine_sword.description\"}"
+	]
+	quest.6020172A91881D7D.title: "{\"translate\":\"advancement.stockpile.craft_adamantine_spear.title\"}"
+	quest.6020172A91881D7D.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_adamantine_spear.description\"}"
+	]
+	quest.1ADE47DED137A4ED.title: "{\"translate\":\"advancement.stockpile.craft_adamantine_hoe.title\"}"
+	quest.1ADE47DED137A4ED.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_adamantine_hoe.description\"}"
+	]
+	quest.5694527B7A31A687.title: "{\"translate\":\"advancement.stockpile.craft_adamantine_pickaxe.title\"}"
+	quest.5694527B7A31A687.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_adamantine_pickaxe.description\"}"
+	]
+	quest.7215007004B40F4F.title: "{\"translate\":\"advancement.stockpile.craft_adamantine_axe.title\"}"
+	quest.7215007004B40F4F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_adamantine_axe.description\"}"
+	]
+	quest.30E969FC97C48481.title: "{\"translate\":\"advancement.stockpile.craft_adamantine_shovel.title\"}"
+	quest.30E969FC97C48481.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_adamantine_shovel.description\"}"
+	]
+	quest.11FFBEF19B380879.title: "{\"translate\":\"advancement.stockpile.craft_adamantine_shears.title\"}"
+	quest.11FFBEF19B380879.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_adamantine_shears.description\"}"
+	]
+	quest.17ADAF1985D1E5B9.title: "{\"translate\":\"advancement.stockpile.craft_adamantine_paxel.title\"}"
+	quest.17ADAF1985D1E5B9.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_adamantine_paxel.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward_items\",\"with\":[\"100\",\"1\",{\"translate\":\"item.stockpile.adamantine_ingot\"}],\"color\":\"gold\"}"
+	]
+	quest.534A2CC95F7C1F55.title: "{\"translate\":\"advancement.stockpile.craft_adamantine_fishing_rod.title\"}"
+	quest.534A2CC95F7C1F55.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_adamantine_fishing_rod.description\"}"
+	]
+	quest.0C5B628A7DC9FACB.title: "{\"translate\":\"advancement.stockpile.voidsteel_ingot.title\"}"
+	quest.0C5B628A7DC9FACB.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.voidsteel_ingot.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward\",\"with\":[\"250\"],\"color\":\"gold\"}"
+	]
+	quest.71C288C7E2ED7C13.title: "{\"translate\":\"advancement.stockpile.craft_voidsteel_sword.title\"}"
+	quest.71C288C7E2ED7C13.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_voidsteel_sword.description\"}"
+	]
+	quest.0647EF9812F081D9.title: "{\"translate\":\"advancement.stockpile.craft_voidsteel_spear.title\"}"
+	quest.0647EF9812F081D9.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_voidsteel_spear.description\"}"
+	]
+	quest.52FE41AA71DEE79B.title: "{\"translate\":\"advancement.stockpile.craft_voidsteel_hoe.title\"}"
+	quest.52FE41AA71DEE79B.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_voidsteel_hoe.description\"}"
+	]
+	quest.34BC822C1F9C7C33.title: "{\"translate\":\"advancement.stockpile.craft_voidsteel_pickaxe.title\"}"
+	quest.34BC822C1F9C7C33.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_voidsteel_pickaxe.description\"}"
+	]
+	quest.2B954446D67EFF91.title: "{\"translate\":\"advancement.stockpile.craft_voidsteel_axe.title\"}"
+	quest.2B954446D67EFF91.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_voidsteel_axe.description\"}"
+	]
+	quest.03FDF9DEEDD07A83.title: "{\"translate\":\"advancement.stockpile.craft_voidsteel_shovel.title\"}"
+	quest.03FDF9DEEDD07A83.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_voidsteel_shovel.description\"}"
+	]
+	quest.507DDC26DAF930F7.title: "{\"translate\":\"advancement.stockpile.craft_voidsteel_shears.title\"}"
+	quest.507DDC26DAF930F7.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_voidsteel_shears.description\"}"
+	]
+	quest.11996E972F1A8B85.title: "{\"translate\":\"advancement.stockpile.craft_voidsteel_paxel.title\"}"
+	quest.11996E972F1A8B85.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_voidsteel_paxel.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward_items\",\"with\":[\"250\",\"8\",{\"translate\":\"item.minecraft.ender_pearl\"}],\"color\":\"gold\"}"
+	]
+	quest.0705C3389F2EA5AD.title: "{\"translate\":\"advancement.stockpile.craft_voidsteel_fishing_rod.title\"}"
+	quest.0705C3389F2EA5AD.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_voidsteel_fishing_rod.description\"}"
+	]
+	quest.13B7D03636CC4C0B.title: "{\"translate\":\"advancement.stockpile.starlight_steel_ingot.title\"}"
+	quest.13B7D03636CC4C0B.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.starlight_steel_ingot.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward\",\"with\":[\"500\"],\"color\":\"gold\"}"
+	]
+	quest.70985FAD13E54269.title: "{\"translate\":\"advancement.stockpile.craft_starlight_steel_sword.title\"}"
+	quest.70985FAD13E54269.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_starlight_steel_sword.description\"}"
+	]
+	quest.681E1B01161CB7CB.title: "{\"translate\":\"advancement.stockpile.craft_starlight_steel_spear.title\"}"
+	quest.681E1B01161CB7CB.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_starlight_steel_spear.description\"}"
+	]
+	quest.7A364AB5012CA905.title: "{\"translate\":\"advancement.stockpile.craft_starlight_steel_hoe.title\"}"
+	quest.7A364AB5012CA905.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_starlight_steel_hoe.description\"}"
+	]
+	quest.67652203B9402A8B.title: "{\"translate\":\"advancement.stockpile.craft_starlight_steel_pickaxe.title\"}"
+	quest.67652203B9402A8B.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_starlight_steel_pickaxe.description\"}"
+	]
+	quest.7938A79342B98F59.title: "{\"translate\":\"advancement.stockpile.craft_starlight_steel_axe.title\"}"
+	quest.7938A79342B98F59.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_starlight_steel_axe.description\"}"
+	]
+	quest.6041DD5496D6AD5D.title: "{\"translate\":\"advancement.stockpile.craft_starlight_steel_shovel.title\"}"
+	quest.6041DD5496D6AD5D.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_starlight_steel_shovel.description\"}"
+	]
+	quest.64B363E3B6A5E65D.title: "{\"translate\":\"advancement.stockpile.craft_starlight_steel_shears.title\"}"
+	quest.64B363E3B6A5E65D.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_starlight_steel_shears.description\"}"
+	]
+	quest.6BBBBD45DD58CC97.title: "{\"translate\":\"advancement.stockpile.craft_starlight_steel_paxel.title\"}"
+	quest.6BBBBD45DD58CC97.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_starlight_steel_paxel.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward_items\",\"with\":[\"500\",\"1\",{\"translate\":\"item.stockpile.adamantine_ingot\"}],\"color\":\"gold\"}"
+	]
+	quest.4478A31B9EF8559F.title: "{\"translate\":\"advancement.stockpile.craft_starlight_steel_fishing_rod.title\"}"
+	quest.4478A31B9EF8559F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_starlight_steel_fishing_rod.description\"}"
+	]
+	quest.6F60ED578EDBFEA9.title: "{\"translate\":\"advancement.stockpile.dragonsteel_ingot.title\"}"
+	quest.6F60ED578EDBFEA9.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.dragonsteel_ingot.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward\",\"with\":[\"1000\"],\"color\":\"gold\"}"
+	]
+	quest.5ECCB083D2C527B3.title: "{\"translate\":\"advancement.stockpile.craft_dragonsteel_sword.title\"}"
+	quest.5ECCB083D2C527B3.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_dragonsteel_sword.description\"}"
+	]
+	quest.7A600BF6AA1BECDD.title: "{\"translate\":\"advancement.stockpile.craft_dragonsteel_spear.title\"}"
+	quest.7A600BF6AA1BECDD.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_dragonsteel_spear.description\"}"
+	]
+	quest.77ABD270BC0C5F89.title: "{\"translate\":\"advancement.stockpile.craft_dragonsteel_hoe.title\"}"
+	quest.77ABD270BC0C5F89.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_dragonsteel_hoe.description\"}"
+	]
+	quest.462EB5DA4CB7F875.title: "{\"translate\":\"advancement.stockpile.craft_dragonsteel_pickaxe.title\"}"
+	quest.462EB5DA4CB7F875.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_dragonsteel_pickaxe.description\"}"
+	]
+	quest.171C483843877585.title: "{\"translate\":\"advancement.stockpile.craft_dragonsteel_axe.title\"}"
+	quest.171C483843877585.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_dragonsteel_axe.description\"}"
+	]
+	quest.3FEA35F97595F2C1.title: "{\"translate\":\"advancement.stockpile.craft_dragonsteel_shovel.title\"}"
+	quest.3FEA35F97595F2C1.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_dragonsteel_shovel.description\"}"
+	]
+	quest.679EA12F604488D3.title: "{\"translate\":\"advancement.stockpile.craft_dragonsteel_shears.title\"}"
+	quest.679EA12F604488D3.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_dragonsteel_shears.description\"}"
+	]
+	quest.7C3E426C2EE10F1F.title: "{\"translate\":\"advancement.stockpile.craft_dragonsteel_paxel.title\"}"
+	quest.7C3E426C2EE10F1F.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_dragonsteel_paxel.description\"}"
+		""
+		"{\"translate\":\"advancement.stockpile.reward_items\",\"with\":[\"1000\",\"4\",{\"translate\":\"item.minecraft.dragon_breath\"}],\"color\":\"gold\"}"
+	]
+	quest.4E5F74AE7037103B.title: "{\"translate\":\"advancement.stockpile.craft_dragonsteel_fishing_rod.title\"}"
+	quest.4E5F74AE7037103B.quest_desc: [
+		"{\"translate\":\"advancement.stockpile.craft_dragonsteel_fishing_rod.description\"}"
+	]
+}

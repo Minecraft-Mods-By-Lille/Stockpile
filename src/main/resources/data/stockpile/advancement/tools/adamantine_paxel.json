@@ -1,0 +1,52 @@
+{
+  "parent": "stockpile:tools/adamantine_shovel",
+  "display": {
+    "icon": {
+      "id": "stockpile:adamantine_paxel"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_adamantine_paxel.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_adamantine_paxel.description",
+      "extra": [
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "advancement.stockpile.reward_items",
+          "with": [
+            "100",
+            "1",
+            {
+              "translate": "item.stockpile.adamantine_ingot"
+            }
+          ],
+          "color": "gold"
+        }
+      ]
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:adamantine_paxel"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 100,
+    "loot": [
+      "stockpile:reward/adamantine_paxel"
+    ]
+  }
+}

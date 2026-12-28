@@ -1,0 +1,30 @@
+{
+  "parent": "stockpile:tools/prismarine_shears",
+  "display": {
+    "icon": {
+      "id": "stockpile:prismarine_fishing_rod"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_prismarine_fishing_rod.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_prismarine_fishing_rod.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:prismarine_fishing_rod"
+          }
+        ]
+      }
+    }
+  }
+}

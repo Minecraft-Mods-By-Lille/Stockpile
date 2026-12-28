@@ -1,0 +1,30 @@
+{
+  "parent": "stockpile:path/dragonsteel",
+  "display": {
+    "icon": {
+      "id": "stockpile:dragonsteel_sword"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_dragonsteel_sword.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_dragonsteel_sword.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:dragonsteel_sword"
+          }
+        ]
+      }
+    }
+  }
+}

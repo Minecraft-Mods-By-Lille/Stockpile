@@ -1,0 +1,30 @@
+{
+  "parent": "stockpile:tools/dragonsteel_axe",
+  "display": {
+    "icon": {
+      "id": "stockpile:dragonsteel_shovel"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_dragonsteel_shovel.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_dragonsteel_shovel.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:dragonsteel_shovel"
+          }
+        ]
+      }
+    }
+  }
+}

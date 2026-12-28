@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:prismarine_shard"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "  /",
+    " /S",
+    "# S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "stockpile:prismarine_fishing_rod"
+  }
+}

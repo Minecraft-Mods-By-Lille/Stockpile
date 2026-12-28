@@ -1,6 +1,17 @@
 {
-    "textures":  {
-                     "layer0":  "stockpile:item/adamantine_paxel"
-                 },
-    "parent":  "minecraft:item/handheld"
+  "parent": "minecraft:item/handheld",
+  "loader": "neoforge:item_layers",
+  "textures": {
+    "layer0": "stockpile:item/adamantine_paxel",
+    "layer1": "stockpile:item/adamantine_paxel_glow"
+  },
+  "neoforge_data": {
+    "layers": {
+      "1": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  }
 }

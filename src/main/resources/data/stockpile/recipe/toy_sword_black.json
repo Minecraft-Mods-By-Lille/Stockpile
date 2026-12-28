@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "toy_sword",
+  "key": {
+    "#": {
+      "item": "minecraft:black_wool"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "#",
+    "#",
+    "/"
+  ],
+  "result": {
+    "count": 1,
+    "id": "stockpile:toy_sword",
+    "components": {
+      "minecraft:dyed_color": {
+        "rgb": 1908001,
+        "show_in_tooltip": false
+      }
+    }
+  }
+}

@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": [
     "SNS",
     "NAN",
@@ -17,7 +18,7 @@
     }
   },
   "result": {
-    "item": "stockpile:starlight_steel_ingot",
+    "id": "stockpile:starlight_steel_ingot",
     "count": 1
   }
 }

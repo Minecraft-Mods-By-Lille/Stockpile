@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "stockpile:bone_fishing_rod",
+    "stockpile:hardened_clay_fishing_rod",
+    "stockpile:crystal_glass_fishing_rod",
+    "stockpile:prismarine_fishing_rod",
+    "stockpile:obsidian_alloy_fishing_rod",
+    "stockpile:adamantine_fishing_rod",
+    "stockpile:voidsteel_fishing_rod",
+    "stockpile:starlight_steel_fishing_rod",
+    "stockpile:dragonsteel_fishing_rod"
+  ]
+}

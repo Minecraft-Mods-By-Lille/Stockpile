@@ -1,0 +1,30 @@
+{
+  "parent": "stockpile:tools/prismarine_pickaxe",
+  "display": {
+    "icon": {
+      "id": "stockpile:prismarine_axe"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_prismarine_axe.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_prismarine_axe.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:prismarine_axe"
+          }
+        ]
+      }
+    }
+  }
+}

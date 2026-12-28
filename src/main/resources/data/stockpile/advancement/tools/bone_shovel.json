@@ -1,0 +1,30 @@
+{
+  "parent": "stockpile:tools/bone_axe",
+  "display": {
+    "icon": {
+      "id": "stockpile:bone_shovel"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_bone_shovel.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_bone_shovel.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:bone_shovel"
+          }
+        ]
+      }
+    }
+  }
+}

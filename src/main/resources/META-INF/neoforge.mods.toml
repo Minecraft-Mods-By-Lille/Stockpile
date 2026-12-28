@@ -1,28 +1,29 @@
 modLoader="javafml"
-loaderVersion="[4,)"
-license="MIT"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
 
 [[mods]]
-modId="stockpile"
-version="1.0.0"
-displayName="Stockpile"
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
 displayURL="https://github.com/Minecraft-Mods-By-Lille/Stockpile"
 logoFile="stockpile.png"
-author="Lille"
+authors="${mod_authors}"
+credits="${mod_credits}"
 description='''
-A Minecraft 1.21.1 NeoForge mod inspired by Silent Gear. Adds a complete 6-tier progression system with 72 tools across 9 material sets using only vanilla materials. Features include bone, hardened clay, crystal glass, copper, obsidian alloy, adamantine, voidsteel, starlight steel, and dragonsteel tiers with complete loot integration and 87 achievements.
+${mod_description}
 '''
 
-[[dependencies.stockpile]]
+[[dependencies.${mod_id}]]
     modId="minecraft"
-    mandatory=true
-    versionRange="[1.21.1,1.22)"
+    type="required"
+    versionRange="${minecraft_version_range}"
     ordering="NONE"
     side="BOTH"
 
-[[dependencies.stockpile]]
+[[dependencies.${mod_id}]]
     modId="neoforge"
-    mandatory=true
-    versionRange="[21,)"
+    type="required"
+    versionRange="${neoforge_version_range}"
     ordering="NONE"
     side="BOTH"

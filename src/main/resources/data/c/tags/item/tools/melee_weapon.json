@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    "stockpile:bone_sword",
+    "stockpile:hardened_clay_sword",
+    "stockpile:crystal_glass_sword",
+    "stockpile:prismarine_sword",
+    "stockpile:obsidian_alloy_sword",
+    "stockpile:adamantine_sword",
+    "stockpile:voidsteel_sword",
+    "stockpile:starlight_steel_sword",
+    "stockpile:dragonsteel_sword",
+    "stockpile:bone_spear",
+    "stockpile:hardened_clay_spear",
+    "stockpile:crystal_glass_spear",
+    "stockpile:prismarine_spear",
+    "stockpile:obsidian_alloy_spear",
+    "stockpile:adamantine_spear",
+    "stockpile:voidsteel_spear",
+    "stockpile:starlight_steel_spear",
+    "stockpile:dragonsteel_spear",
+    "stockpile:bone_axe",
+    "stockpile:hardened_clay_axe",
+    "stockpile:crystal_glass_axe",
+    "stockpile:prismarine_axe",
+    "stockpile:obsidian_alloy_axe",
+    "stockpile:adamantine_axe",
+    "stockpile:voidsteel_axe",
+    "stockpile:starlight_steel_axe",
+    "stockpile:dragonsteel_axe",
+    "#c:tools/paxel"
+  ]
+}

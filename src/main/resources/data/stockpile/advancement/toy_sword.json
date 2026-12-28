@@ -1,0 +1,30 @@
+{
+  "parent": "stockpile:root",
+  "display": {
+    "icon": {
+      "id": "stockpile:toy_sword"
+    },
+    "title": {
+      "translate": "advancement.stockpile.first_toy.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.first_toy.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:toy_sword"
+          }
+        ]
+      }
+    }
+  }
+}

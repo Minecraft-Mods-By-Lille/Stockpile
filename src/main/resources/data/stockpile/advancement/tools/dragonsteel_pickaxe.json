@@ -1,0 +1,30 @@
+{
+  "parent": "stockpile:path/dragonsteel",
+  "display": {
+    "icon": {
+      "id": "stockpile:dragonsteel_pickaxe"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_dragonsteel_pickaxe.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_dragonsteel_pickaxe.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:dragonsteel_pickaxe"
+          }
+        ]
+      }
+    }
+  }
+}

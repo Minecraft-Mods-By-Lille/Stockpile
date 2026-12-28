@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "entries": [
+    "stockpile:village_toolsmith",
+    "stockpile:village_weaponsmith",
+    "stockpile:simple_dungeon",
+    "stockpile:stronghold_library",
+    "stockpile:nether_bridge",
+    "stockpile:end_city_treasure"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "parent": "stockpile:path/starlight_steel",
+  "display": {
+    "icon": {
+      "id": "stockpile:dragonsteel_ingot"
+    },
+    "title": {
+      "translate": "advancement.stockpile.dragonsteel_ingot.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.dragonsteel_ingot.description",
+      "extra": [
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "advancement.stockpile.reward",
+          "with": [
+            "1000"
+          ],
+          "color": "gold"
+        }
+      ]
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:dragonsteel_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1000
+  }
+}

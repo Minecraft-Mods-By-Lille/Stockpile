@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/obsidian_alloy",
+    "#c:ingots/adamantine",
+    "#c:ingots/voidsteel",
+    "#c:ingots/starlight_steel",
+    "#c:ingots/dragonsteel"
+  ]
+}

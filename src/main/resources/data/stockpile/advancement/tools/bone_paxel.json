@@ -1,0 +1,52 @@
+{
+  "parent": "stockpile:tools/bone_shovel",
+  "display": {
+    "icon": {
+      "id": "stockpile:bone_paxel"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_bone_paxel.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_bone_paxel.description",
+      "extra": [
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "advancement.stockpile.reward_items",
+          "with": [
+            "10",
+            "8",
+            {
+              "translate": "item.minecraft.bone_meal"
+            }
+          ],
+          "color": "gold"
+        }
+      ]
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:bone_paxel"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10,
+    "loot": [
+      "stockpile:reward/bone_paxel"
+    ]
+  }
+}

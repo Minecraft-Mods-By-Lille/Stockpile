@@ -1,0 +1,30 @@
+{
+  "parent": "stockpile:tools/starlight_steel_axe",
+  "display": {
+    "icon": {
+      "id": "stockpile:starlight_steel_shovel"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_starlight_steel_shovel.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_starlight_steel_shovel.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:starlight_steel_shovel"
+          }
+        ]
+      }
+    }
+  }
+}
