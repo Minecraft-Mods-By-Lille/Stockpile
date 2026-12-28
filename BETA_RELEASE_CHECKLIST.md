@@ -43,9 +43,9 @@ Ticked boxes were checked by the build, the automated game tests or a developmen
 
 - [x] Jar built: `./gradlew build` (`Stockpile-1.0.0-beta.1.jar`)
 - [x] Release notes and store page texts written
-- [ ] Commit, and merge into `EDGE_Repo` by pull request
-- [ ] Publish the wiki changes
-- [ ] Test the JAR in a clean instance
+- [x] Commit, and merge into `EDGE_Repo` by pull request
+- [x] Publish the wiki changes
+- [x] Test the JAR in a clean instance
 - [ ] Tag `v1.0.0-beta.1` and create the GitHub Release
 - [ ] Upload to CurseForge and Modrinth (proposed)
 
