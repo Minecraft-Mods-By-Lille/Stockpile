@@ -1,0 +1,30 @@
+{
+  "parent": "stockpile:tools/bone_sword",
+  "display": {
+    "icon": {
+      "id": "stockpile:bone_spear"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_bone_spear.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_bone_spear.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:bone_spear"
+          }
+        ]
+      }
+    }
+  }
+}

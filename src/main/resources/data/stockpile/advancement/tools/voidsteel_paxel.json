@@ -1,0 +1,52 @@
+{
+  "parent": "stockpile:tools/voidsteel_shovel",
+  "display": {
+    "icon": {
+      "id": "stockpile:voidsteel_paxel"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_voidsteel_paxel.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_voidsteel_paxel.description",
+      "extra": [
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "advancement.stockpile.reward_items",
+          "with": [
+            "250",
+            "8",
+            {
+              "translate": "item.minecraft.ender_pearl"
+            }
+          ],
+          "color": "gold"
+        }
+      ]
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:voidsteel_paxel"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 250,
+    "loot": [
+      "stockpile:reward/voidsteel_paxel"
+    ]
+  }
+}

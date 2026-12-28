@@ -1,40 +1,38 @@
 {
+  "type": "minecraft:chest",
   "pools": [
     {
       "name": "stronghold_stockpile",
-      "rolls": {
-        "min": 0,
-        "max": 1
-      },
+      "rolls": 1,
       "entries": [
         {
           "type": "item",
-          "name": "stockpile:copper_sword",
+          "name": "stockpile:prismarine_sword",
           "weight": 1
         },
         {
           "type": "item",
-          "name": "stockpile:copper_axe",
+          "name": "stockpile:prismarine_axe",
           "weight": 1
         },
         {
           "type": "item",
-          "name": "stockpile:copper_pickaxe",
+          "name": "stockpile:prismarine_pickaxe",
           "weight": 2
         },
         {
           "type": "item",
-          "name": "stockpile:copper_shovel",
+          "name": "stockpile:prismarine_shovel",
           "weight": 2
         },
         {
           "type": "item",
-          "name": "stockpile:copper_spear",
+          "name": "stockpile:prismarine_spear",
           "weight": 1
         },
         {
           "type": "item",
-          "name": "stockpile:copper_shears",
+          "name": "stockpile:prismarine_shears",
           "weight": 1
         },
         {
@@ -51,6 +49,12 @@
           "type": "item",
           "name": "stockpile:crystal_glass_pickaxe",
           "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.05
         }
       ]
     }

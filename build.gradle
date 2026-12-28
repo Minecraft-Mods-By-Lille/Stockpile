@@ -8,10 +8,22 @@ base.archivesName = project.mod_name
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
+// Game tests: part of the dev runs, not of the jar
+sourceSets {
+    gametest {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+
+def gameTestNamespaces = "${project.mod_id},minecraft" // minecraft: the tests use a vanilla structure template
+
 println "Java: ${System.getProperty 'java.version'}, JVM: ${System.getProperty 'java.vm.version'} (${System.getProperty 'java.vendor'}), Arch: ${System.getProperty 'os.arch'}"
 
 neoForge {
     version = project.neoforge_version
+    
+    addModdingDependenciesTo sourceSets.gametest
     
     parchment {
         minecraftVersion = project.minecraft_version
@@ -21,17 +33,19 @@ neoForge {
     runs {
         client {
             client()
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            systemProperty 'neoforge.enabledGameTestNamespaces', gameTestNamespaces
         }
         
         server {
             server()
             programArgument '--nogui'
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            systemProperty 'neoforge.enabledGameTestNamespaces', gameTestNamespaces
         }
         
         gameTestServer {
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            type = 'gameTestServer'
+            gameDirectory = file('run/gametest')
+            systemProperty 'neoforge.enabledGameTestNamespaces', gameTestNamespaces
         }
         
         data {
@@ -43,6 +57,7 @@ neoForge {
     mods {
         "${project.mod_id}" {
             sourceSet sourceSets.main
+            sourceSet sourceSets.gametest
         }
     }
 }
@@ -66,7 +81,15 @@ tasks.named('test', Test) {
     useJUnitPlatform()
 }
 
+// build does not compile extra source sets by itself
+tasks.named('check') { dependsOn 'gametestClasses' }
+
 processResources {
+    // Working references for the textures, not part of the mod
+    exclude 'assets/stockpile/textures/item/vanilla_references/**'
+    exclude 'assets/stockpile/textures/item/reference_textures/**'
+    exclude 'logo_PLACEHOLDER.txt'
+    
     var replaceProperties = [
         minecraft_version      : project.minecraft_version,
         minecraft_version_range: project.minecraft_version_range,

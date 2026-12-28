@@ -12,11 +12,11 @@
       "projectName": "stockpile",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Modding Work\\Minecraft\\Stockpile\\build\\moddev\\clientRunProgramArgs.txt"
+        "@G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\build\\moddev\\clientRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Modding Work\\Minecraft\\Stockpile\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dstockpile%%C:\\Modding Work\\Minecraft\\Stockpile\\bin\\main"
+        "@G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dstockpile%%G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\run",
       "console": "internalConsole",
@@ -33,11 +33,11 @@
       "projectName": "stockpile",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Modding Work\\Minecraft\\Stockpile\\build\\moddev\\dataRunProgramArgs.txt"
+        "@G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\build\\moddev\\dataRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Modding Work\\Minecraft\\Stockpile\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003dstockpile%%C:\\Modding Work\\Minecraft\\Stockpile\\bin\\main"
+        "@G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dstockpile%%G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\run",
       "console": "internalConsole",
@@ -54,11 +54,11 @@
       "projectName": "stockpile",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Modding Work\\Minecraft\\Stockpile\\build\\moddev\\gameTestServerRunProgramArgs.txt"
+        "@G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\build\\moddev\\gameTestServerRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Modding Work\\Minecraft\\Stockpile\\build\\moddev\\gameTestServerRunVmArgs.txt",
-        "-Dfml.modFolders\u003dstockpile%%C:\\Modding Work\\Minecraft\\Stockpile\\bin\\main"
+        "@G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\build\\moddev\\gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003dstockpile%%G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\run",
       "console": "internalConsole",
@@ -75,11 +75,11 @@
       "projectName": "stockpile",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Modding Work\\Minecraft\\Stockpile\\build\\moddev\\serverRunProgramArgs.txt"
+        "@G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\build\\moddev\\serverRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Modding Work\\Minecraft\\Stockpile\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003dstockpile%%C:\\Modding Work\\Minecraft\\Stockpile\\bin\\main"
+        "@G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dstockpile%%G:\\Modding\\Minecraft\\Modding Work\\Stockpile Mod\\Stockpile\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\run",
       "console": "internalConsole",

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "stockpile:bone_shears",
+    "stockpile:hardened_clay_shears",
+    "stockpile:crystal_glass_shears",
+    "stockpile:prismarine_shears",
+    "stockpile:obsidian_alloy_shears",
+    "stockpile:adamantine_shears",
+    "stockpile:voidsteel_shears",
+    "stockpile:starlight_steel_shears",
+    "stockpile:dragonsteel_shears"
+  ]
+}

@@ -1,11 +1,9 @@
 {
+  "type": "minecraft:chest",
   "pools": [
     {
       "name": "end_city_stockpile",
-      "rolls": {
-        "min": 0,
-        "max": 1
-      },
+      "rolls": 1,
       "entries": [
         {
           "type": "item",
@@ -55,6 +53,12 @@
             }
           ],
           "weight": 2
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.05
         }
       ]
     }

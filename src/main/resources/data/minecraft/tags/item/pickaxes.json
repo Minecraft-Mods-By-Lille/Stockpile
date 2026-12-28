@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "stockpile:bone_pickaxe",
+    "stockpile:hardened_clay_pickaxe",
+    "stockpile:crystal_glass_pickaxe",
+    "stockpile:prismarine_pickaxe",
+    "stockpile:obsidian_alloy_pickaxe",
+    "stockpile:adamantine_pickaxe",
+    "stockpile:voidsteel_pickaxe",
+    "stockpile:starlight_steel_pickaxe",
+    "stockpile:dragonsteel_pickaxe",
+    "#c:tools/paxel"
+  ]
+}

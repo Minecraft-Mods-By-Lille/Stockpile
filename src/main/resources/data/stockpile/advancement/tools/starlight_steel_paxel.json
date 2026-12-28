@@ -1,0 +1,52 @@
+{
+  "parent": "stockpile:tools/starlight_steel_shovel",
+  "display": {
+    "icon": {
+      "id": "stockpile:starlight_steel_paxel"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_starlight_steel_paxel.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_starlight_steel_paxel.description",
+      "extra": [
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "advancement.stockpile.reward_items",
+          "with": [
+            "500",
+            "1",
+            {
+              "translate": "item.stockpile.adamantine_ingot"
+            }
+          ],
+          "color": "gold"
+        }
+      ]
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:starlight_steel_paxel"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 500,
+    "loot": [
+      "stockpile:reward/starlight_steel_paxel"
+    ]
+  }
+}

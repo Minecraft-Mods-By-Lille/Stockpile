@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": [
     "NEN",
     "EOE",
@@ -17,7 +18,7 @@
     }
   },
   "result": {
-    "item": "stockpile:voidsteel_ingot",
+    "id": "stockpile:voidsteel_ingot",
     "count": 1
   }
 }

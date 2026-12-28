@@ -1,21 +1,21 @@
 {
-    "key":  {
-                "#":  {
-                          "item":  "stockpile:obsidian_alloy_ingot"
-                      },
-                "/":  {
-                          "item":  "minecraft:stick"
-                      }
-            },
-    "category":  "equipment",
-    "pattern":  [
-                    "#",
-                    "/",
-                    "/"
-                ],
-    "result":  {
-                   "id":  "stockpile:obsidian_alloy_spear",
-                   "count":  1
-               },
-    "type":  "minecraft:crafting_shaped"
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "stockpile:obsidian_alloy_ingot"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "  #",
+    " / ",
+    "/  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "stockpile:obsidian_alloy_spear"
+  }
 }

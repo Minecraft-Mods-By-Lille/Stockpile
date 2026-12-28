@@ -1,0 +1,1228 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stockpile"
+	group: ""
+	icon: { id: "stockpile:dragonsteel_paxel" }
+	id: "3C1DA496C2FBB7EB"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "stockpile:dragonsteel_paxel" }
+			id: "19C28892E0B12299"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "stockpile:root"
+				criterion: ""
+				id: "098E2267D15AA8D5"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19C28892E0B12299"]
+			icon: { id: "stockpile:toy_sword" }
+			id: "2F78E6F476E3FD6B"
+			tasks: [{
+				advancement: "stockpile:toy_sword"
+				criterion: ""
+				id: "6BFB7989EDDC7851"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["19C28892E0B12299"]
+			icon: { id: "minecraft:bone_meal" }
+			id: "090E0B5CD1790F07"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "stockpile:path/bone"
+				criterion: ""
+				id: "2795C0FFA80FA49D"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["090E0B5CD1790F07"]
+			icon: { id: "stockpile:bone_sword" }
+			id: "22990921D5916C25"
+			tasks: [{
+				advancement: "stockpile:tools/bone_sword"
+				criterion: ""
+				id: "35052E120ED15E7B"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["090E0B5CD1790F07"]
+			icon: { id: "stockpile:bone_spear" }
+			id: "4D36FD47D6B4DE75"
+			tasks: [{
+				advancement: "stockpile:tools/bone_spear"
+				criterion: ""
+				id: "08721DA830F3A19F"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["090E0B5CD1790F07"]
+			icon: { id: "stockpile:bone_hoe" }
+			id: "7967BC1396339329"
+			tasks: [{
+				advancement: "stockpile:tools/bone_hoe"
+				criterion: ""
+				id: "7C39CC446A3CF417"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["090E0B5CD1790F07"]
+			icon: { id: "stockpile:bone_pickaxe" }
+			id: "3B1FE13381BF7173"
+			tasks: [{
+				advancement: "stockpile:tools/bone_pickaxe"
+				criterion: ""
+				id: "1FD3C78FFB9F4AC7"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["090E0B5CD1790F07"]
+			icon: { id: "stockpile:bone_axe" }
+			id: "0EC346DBAD0AFD5F"
+			tasks: [{
+				advancement: "stockpile:tools/bone_axe"
+				criterion: ""
+				id: "2E8BD9B43EB34F37"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["090E0B5CD1790F07"]
+			icon: { id: "stockpile:bone_shovel" }
+			id: "276B7DAB6706C6C5"
+			tasks: [{
+				advancement: "stockpile:tools/bone_shovel"
+				criterion: ""
+				id: "36AA0C631DE61187"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["090E0B5CD1790F07"]
+			icon: { id: "stockpile:bone_shears" }
+			id: "3E3F42F87A466C6B"
+			tasks: [{
+				advancement: "stockpile:tools/bone_shears"
+				criterion: ""
+				id: "2395E94AE878E727"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["3B1FE13381BF7173" "0EC346DBAD0AFD5F" "276B7DAB6706C6C5"]
+			icon: { id: "stockpile:bone_paxel" }
+			id: "20DF7E57CD0BFE1F"
+			tasks: [{
+				advancement: "stockpile:tools/bone_paxel"
+				criterion: ""
+				id: "35F23C669CF72645"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["090E0B5CD1790F07"]
+			icon: { id: "stockpile:bone_fishing_rod" }
+			id: "6C427D8010499071"
+			tasks: [{
+				advancement: "stockpile:tools/bone_fishing_rod"
+				criterion: ""
+				id: "42D1E8526DC7421F"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["090E0B5CD1790F07"]
+			icon: { id: "minecraft:clay_ball" }
+			id: "3A5790F82A787A81"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "stockpile:path/hardened_clay"
+				criterion: ""
+				id: "217AA20E32310B77"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A5790F82A787A81"]
+			icon: { id: "stockpile:hardened_clay_sword" }
+			id: "77E1A4167A8C185D"
+			tasks: [{
+				advancement: "stockpile:tools/hardened_clay_sword"
+				criterion: ""
+				id: "79711B0916EAE453"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3A5790F82A787A81"]
+			icon: { id: "stockpile:hardened_clay_spear" }
+			id: "1B92D4729AA2AB17"
+			tasks: [{
+				advancement: "stockpile:tools/hardened_clay_spear"
+				criterion: ""
+				id: "7DC615AD67A6534F"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3A5790F82A787A81"]
+			icon: { id: "stockpile:hardened_clay_hoe" }
+			id: "041029E677DF47B1"
+			tasks: [{
+				advancement: "stockpile:tools/hardened_clay_hoe"
+				criterion: ""
+				id: "0F96EB9CF8258229"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3A5790F82A787A81"]
+			icon: { id: "stockpile:hardened_clay_pickaxe" }
+			id: "3F56780EE36CB025"
+			tasks: [{
+				advancement: "stockpile:tools/hardened_clay_pickaxe"
+				criterion: ""
+				id: "7A919ED0E0658873"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3A5790F82A787A81"]
+			icon: { id: "stockpile:hardened_clay_axe" }
+			id: "57200119BF571DE5"
+			tasks: [{
+				advancement: "stockpile:tools/hardened_clay_axe"
+				criterion: ""
+				id: "34BDBE776587912F"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3A5790F82A787A81"]
+			icon: { id: "stockpile:hardened_clay_shovel" }
+			id: "4087B668E11E2FB7"
+			tasks: [{
+				advancement: "stockpile:tools/hardened_clay_shovel"
+				criterion: ""
+				id: "158AAE7F186AA381"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3A5790F82A787A81"]
+			icon: { id: "stockpile:hardened_clay_shears" }
+			id: "6FEB83240C9F232B"
+			tasks: [{
+				advancement: "stockpile:tools/hardened_clay_shears"
+				criterion: ""
+				id: "1EB248065807BBB3"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["3F56780EE36CB025" "57200119BF571DE5" "4087B668E11E2FB7"]
+			icon: { id: "stockpile:hardened_clay_paxel" }
+			id: "306AADC98E6621B7"
+			tasks: [{
+				advancement: "stockpile:tools/hardened_clay_paxel"
+				criterion: ""
+				id: "4CBB63EDFC876EAB"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["3A5790F82A787A81"]
+			icon: { id: "stockpile:hardened_clay_fishing_rod" }
+			id: "347E4D2D1EB52C4B"
+			tasks: [{
+				advancement: "stockpile:tools/hardened_clay_fishing_rod"
+				criterion: ""
+				id: "34523F09610930BB"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["3A5790F82A787A81"]
+			icon: { id: "minecraft:glass_pane" }
+			id: "6C3CECC963B452FD"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "stockpile:path/crystal_glass"
+				criterion: ""
+				id: "508287C29E247931"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C3CECC963B452FD"]
+			icon: { id: "stockpile:crystal_glass_sword" }
+			id: "30709165438C5E6D"
+			tasks: [{
+				advancement: "stockpile:tools/crystal_glass_sword"
+				criterion: ""
+				id: "4D0D137CE8DE9163"
+				type: "advancement"
+			}]
+			x: 8.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6C3CECC963B452FD"]
+			icon: { id: "stockpile:crystal_glass_spear" }
+			id: "49B6634B5D5D8017"
+			tasks: [{
+				advancement: "stockpile:tools/crystal_glass_spear"
+				criterion: ""
+				id: "401A8676C46E34D9"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6C3CECC963B452FD"]
+			icon: { id: "stockpile:crystal_glass_hoe" }
+			id: "32AB6D90EAE09BE9"
+			tasks: [{
+				advancement: "stockpile:tools/crystal_glass_hoe"
+				criterion: ""
+				id: "564463599ACD1985"
+				type: "advancement"
+			}]
+			x: 11.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6C3CECC963B452FD"]
+			icon: { id: "stockpile:crystal_glass_pickaxe" }
+			id: "056FCC1C9CA233DF"
+			tasks: [{
+				advancement: "stockpile:tools/crystal_glass_pickaxe"
+				criterion: ""
+				id: "2A0AB86B3CC6ED19"
+				type: "advancement"
+			}]
+			x: 8.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6C3CECC963B452FD"]
+			icon: { id: "stockpile:crystal_glass_axe" }
+			id: "5339648E49317949"
+			tasks: [{
+				advancement: "stockpile:tools/crystal_glass_axe"
+				criterion: ""
+				id: "2B466E2AF102173F"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6C3CECC963B452FD"]
+			icon: { id: "stockpile:crystal_glass_shovel" }
+			id: "4DAB1ABF1A0CCA4F"
+			tasks: [{
+				advancement: "stockpile:tools/crystal_glass_shovel"
+				criterion: ""
+				id: "3E75229D72DDA4FD"
+				type: "advancement"
+			}]
+			x: 11.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6C3CECC963B452FD"]
+			icon: { id: "stockpile:crystal_glass_shears" }
+			id: "147CC46DC63204FB"
+			tasks: [{
+				advancement: "stockpile:tools/crystal_glass_shears"
+				criterion: ""
+				id: "145CDAA95D310BC9"
+				type: "advancement"
+			}]
+			x: 8.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["056FCC1C9CA233DF" "5339648E49317949" "4DAB1ABF1A0CCA4F"]
+			icon: { id: "stockpile:crystal_glass_paxel" }
+			id: "4DE40202BA37D021"
+			tasks: [{
+				advancement: "stockpile:tools/crystal_glass_paxel"
+				criterion: ""
+				id: "4A353E2FB767A79F"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["6C3CECC963B452FD"]
+			icon: { id: "stockpile:crystal_glass_fishing_rod" }
+			id: "68378FD7C9D9489F"
+			tasks: [{
+				advancement: "stockpile:tools/crystal_glass_fishing_rod"
+				criterion: ""
+				id: "3C621CD8E93213FF"
+				type: "advancement"
+			}]
+			x: 11.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["6C3CECC963B452FD"]
+			icon: { id: "minecraft:prismarine_shard" }
+			id: "3F4CBAECF9740BA5"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "stockpile:path/prismarine"
+				criterion: ""
+				id: "7335191C3164117F"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F4CBAECF9740BA5"]
+			icon: { id: "stockpile:prismarine_sword" }
+			id: "6C2C8453417FA28B"
+			tasks: [{
+				advancement: "stockpile:tools/prismarine_sword"
+				criterion: ""
+				id: "4023E4526B9BCF91"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3F4CBAECF9740BA5"]
+			icon: { id: "stockpile:prismarine_spear" }
+			id: "0BB6BC7627921E5F"
+			tasks: [{
+				advancement: "stockpile:tools/prismarine_spear"
+				criterion: ""
+				id: "26CA55E5A078A22D"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3F4CBAECF9740BA5"]
+			icon: { id: "stockpile:prismarine_hoe" }
+			id: "6C623846EFA23C7B"
+			tasks: [{
+				advancement: "stockpile:tools/prismarine_hoe"
+				criterion: ""
+				id: "57EC68729D8841D7"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3F4CBAECF9740BA5"]
+			icon: { id: "stockpile:prismarine_pickaxe" }
+			id: "319FE47F2F2646A7"
+			tasks: [{
+				advancement: "stockpile:tools/prismarine_pickaxe"
+				criterion: ""
+				id: "1038929311CCDA0D"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3F4CBAECF9740BA5"]
+			icon: { id: "stockpile:prismarine_axe" }
+			id: "5A0F637252123F95"
+			tasks: [{
+				advancement: "stockpile:tools/prismarine_axe"
+				criterion: ""
+				id: "669C41F590951263"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3F4CBAECF9740BA5"]
+			icon: { id: "stockpile:prismarine_shovel" }
+			id: "57722641ACDD007F"
+			tasks: [{
+				advancement: "stockpile:tools/prismarine_shovel"
+				criterion: ""
+				id: "247C6F09347B1EF3"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3F4CBAECF9740BA5"]
+			icon: { id: "stockpile:prismarine_shears" }
+			id: "212A6815D9822E9F"
+			tasks: [{
+				advancement: "stockpile:tools/prismarine_shears"
+				criterion: ""
+				id: "6B89A1A08AE65541"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["319FE47F2F2646A7" "5A0F637252123F95" "57722641ACDD007F"]
+			icon: { id: "stockpile:prismarine_paxel" }
+			id: "1DB0F6FBF93D451F"
+			tasks: [{
+				advancement: "stockpile:tools/prismarine_paxel"
+				criterion: ""
+				id: "0001A8AFE1203AE5"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["3F4CBAECF9740BA5"]
+			icon: { id: "stockpile:prismarine_fishing_rod" }
+			id: "21858C58FDE5C8B1"
+			tasks: [{
+				advancement: "stockpile:tools/prismarine_fishing_rod"
+				criterion: ""
+				id: "000F87119F0F1C05"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["3F4CBAECF9740BA5"]
+			icon: { id: "stockpile:obsidian_alloy_ingot" }
+			id: "0925DDC573713049"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "stockpile:path/obsidian_alloy"
+				criterion: ""
+				id: "757D70A42D570F73"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0925DDC573713049"]
+			icon: { id: "stockpile:obsidian_alloy_sword" }
+			id: "116846704BC49D7D"
+			tasks: [{
+				advancement: "stockpile:tools/obsidian_alloy_sword"
+				criterion: ""
+				id: "14FC7F587EFB7CB1"
+				type: "advancement"
+			}]
+			x: 18.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0925DDC573713049"]
+			icon: { id: "stockpile:obsidian_alloy_spear" }
+			id: "4C827401FFE0437F"
+			tasks: [{
+				advancement: "stockpile:tools/obsidian_alloy_spear"
+				criterion: ""
+				id: "50783CE2CA5E28FD"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0925DDC573713049"]
+			icon: { id: "stockpile:obsidian_alloy_hoe" }
+			id: "7EB128DB1866121F"
+			tasks: [{
+				advancement: "stockpile:tools/obsidian_alloy_hoe"
+				criterion: ""
+				id: "5C875332CD759D9D"
+				type: "advancement"
+			}]
+			x: 21.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0925DDC573713049"]
+			icon: { id: "stockpile:obsidian_alloy_pickaxe" }
+			id: "517EE85645EB758D"
+			tasks: [{
+				advancement: "stockpile:tools/obsidian_alloy_pickaxe"
+				criterion: ""
+				id: "01E65B56AFD7C00D"
+				type: "advancement"
+			}]
+			x: 18.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0925DDC573713049"]
+			icon: { id: "stockpile:obsidian_alloy_axe" }
+			id: "7537232F4748B097"
+			tasks: [{
+				advancement: "stockpile:tools/obsidian_alloy_axe"
+				criterion: ""
+				id: "1BA3D4CBE02C125D"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0925DDC573713049"]
+			icon: { id: "stockpile:obsidian_alloy_shovel" }
+			id: "0B64EC5E0B2627AB"
+			tasks: [{
+				advancement: "stockpile:tools/obsidian_alloy_shovel"
+				criterion: ""
+				id: "2A225AC6827F72F9"
+				type: "advancement"
+			}]
+			x: 21.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0925DDC573713049"]
+			icon: { id: "stockpile:obsidian_alloy_shears" }
+			id: "606C5DD92EE64DED"
+			tasks: [{
+				advancement: "stockpile:tools/obsidian_alloy_shears"
+				criterion: ""
+				id: "6E71428CACEAF6E9"
+				type: "advancement"
+			}]
+			x: 18.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["517EE85645EB758D" "7537232F4748B097" "0B64EC5E0B2627AB"]
+			icon: { id: "stockpile:obsidian_alloy_paxel" }
+			id: "7388A2B28EFB3829"
+			tasks: [{
+				advancement: "stockpile:tools/obsidian_alloy_paxel"
+				criterion: ""
+				id: "5A1A24E1ED8E2F49"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["0925DDC573713049"]
+			icon: { id: "stockpile:obsidian_alloy_fishing_rod" }
+			id: "5D7E5FC31BB850CD"
+			tasks: [{
+				advancement: "stockpile:tools/obsidian_alloy_fishing_rod"
+				criterion: ""
+				id: "7B826652A30D3285"
+				type: "advancement"
+			}]
+			x: 21.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["0925DDC573713049"]
+			icon: { id: "stockpile:adamantine_ingot" }
+			id: "0F7E4604B856412F"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "stockpile:path/adamantine"
+				criterion: ""
+				id: "3838485F60EE08EF"
+				type: "advancement"
+			}]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F7E4604B856412F"]
+			icon: { id: "stockpile:adamantine_sword" }
+			id: "36EC3DEB278A5F61"
+			tasks: [{
+				advancement: "stockpile:tools/adamantine_sword"
+				criterion: ""
+				id: "5AC266FBBFD1E6CB"
+				type: "advancement"
+			}]
+			x: 23.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0F7E4604B856412F"]
+			icon: { id: "stockpile:adamantine_spear" }
+			id: "6020172A91881D7D"
+			tasks: [{
+				advancement: "stockpile:tools/adamantine_spear"
+				criterion: ""
+				id: "1E21DEEC7E54A807"
+				type: "advancement"
+			}]
+			x: 25.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0F7E4604B856412F"]
+			icon: { id: "stockpile:adamantine_hoe" }
+			id: "1ADE47DED137A4ED"
+			tasks: [{
+				advancement: "stockpile:tools/adamantine_hoe"
+				criterion: ""
+				id: "3A181CBE50EADD09"
+				type: "advancement"
+			}]
+			x: 26.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0F7E4604B856412F"]
+			icon: { id: "stockpile:adamantine_pickaxe" }
+			id: "5694527B7A31A687"
+			tasks: [{
+				advancement: "stockpile:tools/adamantine_pickaxe"
+				criterion: ""
+				id: "352B4DC27B433A5B"
+				type: "advancement"
+			}]
+			x: 23.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0F7E4604B856412F"]
+			icon: { id: "stockpile:adamantine_axe" }
+			id: "7215007004B40F4F"
+			tasks: [{
+				advancement: "stockpile:tools/adamantine_axe"
+				criterion: ""
+				id: "694A6ED787DEE409"
+				type: "advancement"
+			}]
+			x: 25.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0F7E4604B856412F"]
+			icon: { id: "stockpile:adamantine_shovel" }
+			id: "30E969FC97C48481"
+			tasks: [{
+				advancement: "stockpile:tools/adamantine_shovel"
+				criterion: ""
+				id: "12CCEADE324FC5B3"
+				type: "advancement"
+			}]
+			x: 26.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0F7E4604B856412F"]
+			icon: { id: "stockpile:adamantine_shears" }
+			id: "11FFBEF19B380879"
+			tasks: [{
+				advancement: "stockpile:tools/adamantine_shears"
+				criterion: ""
+				id: "5EEEA3C1FA13279D"
+				type: "advancement"
+			}]
+			x: 23.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["5694527B7A31A687" "7215007004B40F4F" "30E969FC97C48481"]
+			icon: { id: "stockpile:adamantine_paxel" }
+			id: "17ADAF1985D1E5B9"
+			tasks: [{
+				advancement: "stockpile:tools/adamantine_paxel"
+				criterion: ""
+				id: "0B297C9A490426DF"
+				type: "advancement"
+			}]
+			x: 25.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["0F7E4604B856412F"]
+			icon: { id: "stockpile:adamantine_fishing_rod" }
+			id: "534A2CC95F7C1F55"
+			tasks: [{
+				advancement: "stockpile:tools/adamantine_fishing_rod"
+				criterion: ""
+				id: "2FDD695773F9C08F"
+				type: "advancement"
+			}]
+			x: 26.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["0F7E4604B856412F"]
+			icon: { id: "stockpile:voidsteel_ingot" }
+			id: "0C5B628A7DC9FACB"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "stockpile:path/voidsteel"
+				criterion: ""
+				id: "3EE77277ECA4EB4B"
+				type: "advancement"
+			}]
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C5B628A7DC9FACB"]
+			icon: { id: "stockpile:voidsteel_sword" }
+			id: "71C288C7E2ED7C13"
+			tasks: [{
+				advancement: "stockpile:tools/voidsteel_sword"
+				criterion: ""
+				id: "28618A4182DBE1E5"
+				type: "advancement"
+			}]
+			x: 28.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C5B628A7DC9FACB"]
+			icon: { id: "stockpile:voidsteel_spear" }
+			id: "0647EF9812F081D9"
+			tasks: [{
+				advancement: "stockpile:tools/voidsteel_spear"
+				criterion: ""
+				id: "6B096CDC7009A9A3"
+				type: "advancement"
+			}]
+			x: 30.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C5B628A7DC9FACB"]
+			icon: { id: "stockpile:voidsteel_hoe" }
+			id: "52FE41AA71DEE79B"
+			tasks: [{
+				advancement: "stockpile:tools/voidsteel_hoe"
+				criterion: ""
+				id: "6F7A997B2DCDC52F"
+				type: "advancement"
+			}]
+			x: 31.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C5B628A7DC9FACB"]
+			icon: { id: "stockpile:voidsteel_pickaxe" }
+			id: "34BC822C1F9C7C33"
+			tasks: [{
+				advancement: "stockpile:tools/voidsteel_pickaxe"
+				criterion: ""
+				id: "159D9B0A0452E045"
+				type: "advancement"
+			}]
+			x: 28.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0C5B628A7DC9FACB"]
+			icon: { id: "stockpile:voidsteel_axe" }
+			id: "2B954446D67EFF91"
+			tasks: [{
+				advancement: "stockpile:tools/voidsteel_axe"
+				criterion: ""
+				id: "30CF2FD583C6D16D"
+				type: "advancement"
+			}]
+			x: 30.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0C5B628A7DC9FACB"]
+			icon: { id: "stockpile:voidsteel_shovel" }
+			id: "03FDF9DEEDD07A83"
+			tasks: [{
+				advancement: "stockpile:tools/voidsteel_shovel"
+				criterion: ""
+				id: "0BEE7211CBEF384D"
+				type: "advancement"
+			}]
+			x: 31.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0C5B628A7DC9FACB"]
+			icon: { id: "stockpile:voidsteel_shears" }
+			id: "507DDC26DAF930F7"
+			tasks: [{
+				advancement: "stockpile:tools/voidsteel_shears"
+				criterion: ""
+				id: "6A8574A0D0E51FAD"
+				type: "advancement"
+			}]
+			x: 28.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["34BC822C1F9C7C33" "2B954446D67EFF91" "03FDF9DEEDD07A83"]
+			icon: { id: "stockpile:voidsteel_paxel" }
+			id: "11996E972F1A8B85"
+			tasks: [{
+				advancement: "stockpile:tools/voidsteel_paxel"
+				criterion: ""
+				id: "33FAAD40558C4F45"
+				type: "advancement"
+			}]
+			x: 30.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["0C5B628A7DC9FACB"]
+			icon: { id: "stockpile:voidsteel_fishing_rod" }
+			id: "0705C3389F2EA5AD"
+			tasks: [{
+				advancement: "stockpile:tools/voidsteel_fishing_rod"
+				criterion: ""
+				id: "7C26C7225598275B"
+				type: "advancement"
+			}]
+			x: 31.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["0C5B628A7DC9FACB"]
+			icon: { id: "stockpile:starlight_steel_ingot" }
+			id: "13B7D03636CC4C0B"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "stockpile:path/starlight_steel"
+				criterion: ""
+				id: "30E9EDBCA622914D"
+				type: "advancement"
+			}]
+			x: 35.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13B7D03636CC4C0B"]
+			icon: { id: "stockpile:starlight_steel_sword" }
+			id: "70985FAD13E54269"
+			tasks: [{
+				advancement: "stockpile:tools/starlight_steel_sword"
+				criterion: ""
+				id: "0379FB6146217FEF"
+				type: "advancement"
+			}]
+			x: 33.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["13B7D03636CC4C0B"]
+			icon: { id: "stockpile:starlight_steel_spear" }
+			id: "681E1B01161CB7CB"
+			tasks: [{
+				advancement: "stockpile:tools/starlight_steel_spear"
+				criterion: ""
+				id: "5C78A5B333724267"
+				type: "advancement"
+			}]
+			x: 35.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["13B7D03636CC4C0B"]
+			icon: { id: "stockpile:starlight_steel_hoe" }
+			id: "7A364AB5012CA905"
+			tasks: [{
+				advancement: "stockpile:tools/starlight_steel_hoe"
+				criterion: ""
+				id: "2CE7BC8B55BF0DBB"
+				type: "advancement"
+			}]
+			x: 36.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["13B7D03636CC4C0B"]
+			icon: { id: "stockpile:starlight_steel_pickaxe" }
+			id: "67652203B9402A8B"
+			tasks: [{
+				advancement: "stockpile:tools/starlight_steel_pickaxe"
+				criterion: ""
+				id: "6069C404D7F638E5"
+				type: "advancement"
+			}]
+			x: 33.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["13B7D03636CC4C0B"]
+			icon: { id: "stockpile:starlight_steel_axe" }
+			id: "7938A79342B98F59"
+			tasks: [{
+				advancement: "stockpile:tools/starlight_steel_axe"
+				criterion: ""
+				id: "0F8FCFCBE8694C7B"
+				type: "advancement"
+			}]
+			x: 35.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["13B7D03636CC4C0B"]
+			icon: { id: "stockpile:starlight_steel_shovel" }
+			id: "6041DD5496D6AD5D"
+			tasks: [{
+				advancement: "stockpile:tools/starlight_steel_shovel"
+				criterion: ""
+				id: "26C24E5F0E6382AF"
+				type: "advancement"
+			}]
+			x: 36.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["13B7D03636CC4C0B"]
+			icon: { id: "stockpile:starlight_steel_shears" }
+			id: "64B363E3B6A5E65D"
+			tasks: [{
+				advancement: "stockpile:tools/starlight_steel_shears"
+				criterion: ""
+				id: "08EBB67CFB89DC51"
+				type: "advancement"
+			}]
+			x: 33.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["67652203B9402A8B" "7938A79342B98F59" "6041DD5496D6AD5D"]
+			icon: { id: "stockpile:starlight_steel_paxel" }
+			id: "6BBBBD45DD58CC97"
+			tasks: [{
+				advancement: "stockpile:tools/starlight_steel_paxel"
+				criterion: ""
+				id: "1B7A871E35EB835B"
+				type: "advancement"
+			}]
+			x: 35.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["13B7D03636CC4C0B"]
+			icon: { id: "stockpile:starlight_steel_fishing_rod" }
+			id: "4478A31B9EF8559F"
+			tasks: [{
+				advancement: "stockpile:tools/starlight_steel_fishing_rod"
+				criterion: ""
+				id: "1B3A84931D017B2D"
+				type: "advancement"
+			}]
+			x: 36.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["13B7D03636CC4C0B"]
+			icon: { id: "stockpile:dragonsteel_ingot" }
+			id: "6F60ED578EDBFEA9"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				advancement: "stockpile:path/dragonsteel"
+				criterion: ""
+				id: "6C6F32322F684175"
+				type: "advancement"
+			}]
+			x: 40.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F60ED578EDBFEA9"]
+			icon: { id: "stockpile:dragonsteel_sword" }
+			id: "5ECCB083D2C527B3"
+			tasks: [{
+				advancement: "stockpile:tools/dragonsteel_sword"
+				criterion: ""
+				id: "2EDE22559633B691"
+				type: "advancement"
+			}]
+			x: 38.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6F60ED578EDBFEA9"]
+			icon: { id: "stockpile:dragonsteel_spear" }
+			id: "7A600BF6AA1BECDD"
+			tasks: [{
+				advancement: "stockpile:tools/dragonsteel_spear"
+				criterion: ""
+				id: "3571901875C30521"
+				type: "advancement"
+			}]
+			x: 40.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6F60ED578EDBFEA9"]
+			icon: { id: "stockpile:dragonsteel_hoe" }
+			id: "77ABD270BC0C5F89"
+			tasks: [{
+				advancement: "stockpile:tools/dragonsteel_hoe"
+				criterion: ""
+				id: "400378307F69F0B7"
+				type: "advancement"
+			}]
+			x: 41.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6F60ED578EDBFEA9"]
+			icon: { id: "stockpile:dragonsteel_pickaxe" }
+			id: "462EB5DA4CB7F875"
+			tasks: [{
+				advancement: "stockpile:tools/dragonsteel_pickaxe"
+				criterion: ""
+				id: "77079F8EEB2D32A7"
+				type: "advancement"
+			}]
+			x: 38.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6F60ED578EDBFEA9"]
+			icon: { id: "stockpile:dragonsteel_axe" }
+			id: "171C483843877585"
+			tasks: [{
+				advancement: "stockpile:tools/dragonsteel_axe"
+				criterion: ""
+				id: "145F3435C88F8575"
+				type: "advancement"
+			}]
+			x: 40.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6F60ED578EDBFEA9"]
+			icon: { id: "stockpile:dragonsteel_shovel" }
+			id: "3FEA35F97595F2C1"
+			tasks: [{
+				advancement: "stockpile:tools/dragonsteel_shovel"
+				criterion: ""
+				id: "37755A21F499C79F"
+				type: "advancement"
+			}]
+			x: 41.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6F60ED578EDBFEA9"]
+			icon: { id: "stockpile:dragonsteel_shears" }
+			id: "679EA12F604488D3"
+			tasks: [{
+				advancement: "stockpile:tools/dragonsteel_shears"
+				criterion: ""
+				id: "79A4771B086D61B3"
+				type: "advancement"
+			}]
+			x: 38.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["462EB5DA4CB7F875" "171C483843877585" "3FEA35F97595F2C1"]
+			icon: { id: "stockpile:dragonsteel_paxel" }
+			id: "7C3E426C2EE10F1F"
+			tasks: [{
+				advancement: "stockpile:tools/dragonsteel_paxel"
+				criterion: ""
+				id: "0A3D2D39CC6D1521"
+				type: "advancement"
+			}]
+			x: 40.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["6F60ED578EDBFEA9"]
+			icon: { id: "stockpile:dragonsteel_fishing_rod" }
+			id: "4E5F74AE7037103B"
+			tasks: [{
+				advancement: "stockpile:tools/dragonsteel_fishing_rod"
+				criterion: ""
+				id: "7B8A4F724E88E2E5"
+				type: "advancement"
+			}]
+			x: 41.5d
+			y: 4.75d
+		}
+	]
+}

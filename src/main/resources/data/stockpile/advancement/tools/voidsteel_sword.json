@@ -1,0 +1,30 @@
+{
+  "parent": "stockpile:path/voidsteel",
+  "display": {
+    "icon": {
+      "id": "stockpile:voidsteel_sword"
+    },
+    "title": {
+      "translate": "advancement.stockpile.craft_voidsteel_sword.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.craft_voidsteel_sword.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:voidsteel_sword"
+          }
+        ]
+      }
+    }
+  }
+}

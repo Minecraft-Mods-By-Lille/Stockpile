@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": [
     "BSB",
     "SVS",
@@ -17,7 +18,7 @@
     }
   },
   "result": {
-    "item": "stockpile:dragonsteel_ingot",
+    "id": "stockpile:dragonsteel_ingot",
     "count": 1
   }
 }

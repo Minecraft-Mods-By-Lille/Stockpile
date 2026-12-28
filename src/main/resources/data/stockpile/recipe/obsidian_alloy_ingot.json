@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": [
     "IOI",
     "OIO", 
@@ -14,7 +15,7 @@
     }
   },
   "result": {
-    "item": "stockpile:obsidian_alloy_ingot",
+    "id": "stockpile:obsidian_alloy_ingot",
     "count": 1
   }
 }

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "stockpile:bone_axe",
+    "stockpile:hardened_clay_axe",
+    "stockpile:crystal_glass_axe",
+    "stockpile:prismarine_axe",
+    "stockpile:obsidian_alloy_axe",
+    "stockpile:adamantine_axe",
+    "stockpile:voidsteel_axe",
+    "stockpile:starlight_steel_axe",
+    "stockpile:dragonsteel_axe",
+    "#c:tools/paxel"
+  ]
+}

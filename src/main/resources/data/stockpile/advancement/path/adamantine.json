@@ -1,0 +1,45 @@
+{
+  "parent": "stockpile:path/obsidian_alloy",
+  "display": {
+    "icon": {
+      "id": "stockpile:adamantine_ingot"
+    },
+    "title": {
+      "translate": "advancement.stockpile.adamantine_ingot.title"
+    },
+    "description": {
+      "translate": "advancement.stockpile.adamantine_ingot.description",
+      "extra": [
+        {
+          "text": "\n"
+        },
+        {
+          "translate": "advancement.stockpile.reward",
+          "with": [
+            "100"
+          ],
+          "color": "gold"
+        }
+      ]
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "stockpile:adamantine_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 100
+  }
+}

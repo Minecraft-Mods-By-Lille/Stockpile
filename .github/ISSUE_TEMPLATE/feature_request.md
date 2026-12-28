@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest an idea or enhancement for the mod
+about: Suggest an idea for Stockpile
 title: "[Feature] "
 labels: enhancement
 assignees: ''

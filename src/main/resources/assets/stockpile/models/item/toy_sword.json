@@ -1,6 +1,7 @@
 {
-    "textures":  {
-                     "layer0":  "stockpile:item/toy_sword"
-                 },
-    "parent":  "minecraft:item/handheld"
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "stockpile:item/toy_sword_blade",
+    "layer1": "stockpile:item/toy_sword_handle"
+  }
 }

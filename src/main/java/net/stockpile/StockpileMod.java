@@ -1,5 +1,8 @@
 package net.stockpile;
 
+import net.minecraft.core.dispenser.ShearsDispenseItemBehavior;
+import net.minecraft.world.item.ShearsItem;
+import net.minecraft.world.level.block.DispenserBlock;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
@@ -26,6 +29,11 @@ public class StockpileMod {
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {
+        // Dispensers use our shears the same way as vanilla shears
+        event.enqueueWork(() -> ModItems.ITEMS.getEntries().stream()
+                .map(entry -> entry.get())
+                .filter(item -> item instanceof ShearsItem)
+                .forEach(item -> DispenserBlock.registerBehavior(item, new ShearsDispenseItemBehavior())));
         LOGGER.info("Stockpile Mod setup complete");
     }
 }

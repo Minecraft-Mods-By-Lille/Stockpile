@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": [
     "DDD",
     "DED",
@@ -14,7 +15,7 @@
     }
   },
   "result": {
-    "item": "stockpile:adamantine_ingot",
+    "id": "stockpile:adamantine_ingot",
     "count": 1
   }
 }

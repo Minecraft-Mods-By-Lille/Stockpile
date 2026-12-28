@@ -1,6 +1,7 @@
 package net.stockpile.util;
 
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -14,24 +15,25 @@ public class ModTiers {
     
     // ========== TIER 0 - TOY (Fun item - No damage, just knockback!) ========== //
     // Made from wool - purely for fun, does no damage but still has sword knockback
+    // Repairs with any wool
     public static final Tier TOY = new SimpleTier(
             BlockTags.INCORRECT_FOR_WOODEN_TOOL,
             59,                                 // same as wood
             2.0F,                               // same speed as wood sword
             0.0F,                               // NO damage bonus!
             15,                                 // same as wood
-            () -> Ingredient.of(net.minecraft.world.level.block.Blocks.WHITE_WOOL)
+            () -> Ingredient.of(ItemTags.WOOL)
     );
     
     // ========== TIER 1 - BONE (Wood level - High damage, low durability) ========== //
     // Very accessible early-game material from skeleton drops
     // Uses vanilla bone meal for repairs (3 bone meal per bone = extremely cheap repairs!)
     public static final Tier BONE = new SimpleTier(
-            BlockTags.INCORRECT_FOR_STONE_TOOL,
+            BlockTags.INCORRECT_FOR_WOODEN_TOOL,
             80,                                 // worse than wood (59 is too low, 80 is reasonable)
             2.5F,                               // slightly faster than wood (2.0)
-            1.5F,                               // HIGHER damage than wood (0.0) but less than stone (1.0)
-            12,                                 // good enchantability (better than wood's 15)
+            1.5F,                               // HIGHER damage than wood (0.0) and stone (1.0)
+            12,                                 // good enchantability (a little below wood's 15)
             () -> Ingredient.of(Items.BONE_MEAL)
     );
     
@@ -57,14 +59,14 @@ public class ModTiers {
             () -> Ingredient.of(Items.GLASS_PANE)
     );
     
-    // ========== TIER 3 - COPPER (Iron level - Balanced) ========== //
-    public static final Tier COPPER = new SimpleTier(
+    // ========== TIER 3 - PRISMARINE (Iron level - Balanced) ========== //
+    public static final Tier PRISMARINE = new SimpleTier(
             BlockTags.INCORRECT_FOR_IRON_TOOL,
-            240,                                // decent durability (iron = 250)
-            5.8F,                               // decent speed
-            1.5F,                               // decent damage
-            11,                                 // good enchantability
-            () -> Ingredient.of(Items.COPPER_INGOT)  // Use vanilla copper ingot
+            300,                                // a little above iron (250)
+            6.0F,                               // same as iron
+            2.0F,                               // same as iron
+            14,                                 // same as iron
+            () -> Ingredient.of(Items.PRISMARINE_SHARD)  // Use vanilla prismarine shard
     );
     
     // ========== TIER 3 - OBSIDIAN ALLOY (Iron level - High Durability) ========== //
@@ -72,8 +74,8 @@ public class ModTiers {
     public static final Tier OBSIDIAN_ALLOY = new SimpleTier(
             BlockTags.INCORRECT_FOR_IRON_TOOL,
             420,                                // HIGH durability for tier 3
-            5.0F,                               // slower than copper
-            1.8F,                               // higher damage than copper
+            5.0F,                               // slower than prismarine
+            1.8F,                               // a little less damage than prismarine
             9,                                  // lower enchantability
             () -> Ingredient.of(ModItems.OBSIDIAN_ALLOY_INGOT.get())
     );
@@ -101,11 +103,11 @@ public class ModTiers {
     );
     
     // ========== TIER 5 - STARLIGHT STEEL (Netherite level - Speed Focus) ========== //
-    // Netherite fused with gold - emphasizes speed and enchantability
+    // Netherite forged with nether stars - emphasizes speed and enchantability
     public static final Tier STARLIGHT_STEEL = new SimpleTier(
             BlockTags.INCORRECT_FOR_NETHERITE_TOOL,
             1850,                               // lower durability than voidsteel
-            11.0F,                              // VERY fast (emphasizes gold's speed)
+            11.0F,                              // VERY fast
             3.8F,                               // slightly lower damage
             25,                                 // VERY high enchantability
             () -> Ingredient.of(ModItems.STARLIGHT_STEEL_INGOT.get())

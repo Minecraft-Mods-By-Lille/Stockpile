@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "stockpile:bone_shovel",
+    "stockpile:hardened_clay_shovel",
+    "stockpile:crystal_glass_shovel",
+    "stockpile:prismarine_shovel",
+    "stockpile:obsidian_alloy_shovel",
+    "stockpile:adamantine_shovel",
+    "stockpile:voidsteel_shovel",
+    "stockpile:starlight_steel_shovel",
+    "stockpile:dragonsteel_shovel",
+    "#c:tools/paxel"
+  ]
+}

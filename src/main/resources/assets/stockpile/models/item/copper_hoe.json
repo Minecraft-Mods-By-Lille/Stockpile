@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "layer0":  "stockpile:item/copper_hoe"
-                 },
-    "parent":  "minecraft:item/handheld"
-}

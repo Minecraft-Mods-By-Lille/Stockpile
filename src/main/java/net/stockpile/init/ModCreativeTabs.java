@@ -57,16 +57,16 @@ public class ModCreativeTabs {
                         output.accept(ModItems.CRYSTAL_GLASS_FISHING_ROD.get());
                         output.accept(ModItems.CRYSTAL_GLASS_PAXEL.get());
                         
-                        // Tier 3 - Copper Tools (Balanced)
-                        output.accept(ModItems.COPPER_SWORD.get());
-                        output.accept(ModItems.COPPER_SPEAR.get());
-                        output.accept(ModItems.COPPER_AXE.get());
-                        output.accept(ModItems.COPPER_PICKAXE.get());
-                        output.accept(ModItems.COPPER_SHOVEL.get());
-                        output.accept(ModItems.COPPER_HOE.get());
-                        output.accept(ModItems.COPPER_SHEARS.get());
-                        output.accept(ModItems.COPPER_FISHING_ROD.get());
-                        output.accept(ModItems.COPPER_PAXEL.get());
+                        // Tier 3 - Prismarine Tools (Balanced)
+                        output.accept(ModItems.PRISMARINE_SWORD.get());
+                        output.accept(ModItems.PRISMARINE_SPEAR.get());
+                        output.accept(ModItems.PRISMARINE_AXE.get());
+                        output.accept(ModItems.PRISMARINE_PICKAXE.get());
+                        output.accept(ModItems.PRISMARINE_SHOVEL.get());
+                        output.accept(ModItems.PRISMARINE_HOE.get());
+                        output.accept(ModItems.PRISMARINE_SHEARS.get());
+                        output.accept(ModItems.PRISMARINE_FISHING_ROD.get());
+                        output.accept(ModItems.PRISMARINE_PAXEL.get());
                         
                         // Tier 3 - Obsidian Alloy Tools (High Durability)
                         output.accept(ModItems.OBSIDIAN_ALLOY_SWORD.get());
@@ -127,7 +127,7 @@ public class ModCreativeTabs {
                         // Tier 1 uses vanilla bone meal (Items.BONE_MEAL) - no custom material
                         // Tier 2 Hardened Clay uses vanilla clay_ball (Items.CLAY_BALL) - no custom material
                         // Crystal Glass tools use vanilla glass_pane as material
-                        // Copper tools use vanilla copper_ingot (Items.COPPER_INGOT) - no custom material
+                        // Prismarine tools use vanilla prismarine_shard (Items.PRISMARINE_SHARD) - no custom material
                         output.accept(ModItems.OBSIDIAN_ALLOY_INGOT.get());
                         output.accept(ModItems.ADAMANTINE_INGOT.get());
                         output.accept(ModItems.VOIDSTEEL_INGOT.get());
